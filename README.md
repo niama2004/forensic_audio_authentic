@@ -311,14 +311,6 @@ Activer le GPU dans **Settings → Accelerator → GPU T4 x2** avant d'exécuter
 | FAR @ 1% FRR | < 3% |
 | Accuracy test set | > 95% |
 
----
-
-## 👥 Contributeurs
-
-| Nom | Rôle |
-|---|---|
-| **[Nom 1]** | Modélisation deep learning, entraînement, XAI |
-| **[Nom 2]** | Prétraitement audio, simulation splices, interface Gradio |
 
 ---
 
